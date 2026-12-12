@@ -93,6 +93,20 @@
             "groupby": [
               "Function"
             ]
+          },
+          {
+            "window": [
+              {
+                "op": "row_number",
+                "as": "rank"
+              }
+            ],
+            "sort": [
+              {
+                "field": "classes",
+                "order": "descending"
+              }
+            ]
           }
         ],
         "layer": [
@@ -123,8 +137,8 @@
             "field": "Function",
             "type": "nominal",
             "sort": {
-              "field": "classes",
-              "order": "descending"
+              "field": "rank",
+              "order": "ascending"
             },
             "axis": {
               "title": null
