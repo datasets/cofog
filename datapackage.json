@@ -93,53 +93,13 @@
             "groupby": [
               "Function"
             ]
-          },
-          {
-            "window": [
-              {
-                "op": "row_number",
-                "as": "rank"
-              }
-            ],
-            "sort": [
-              {
-                "field": "classes",
-                "order": "descending"
-              }
-            ]
-          }
-        ],
-        "layer": [
-          {
-            "mark": {
-              "type": "bar",
-              "color": "#111827"
-            }
-          },
-          {
-            "mark": {
-              "type": "text",
-              "align": "left",
-              "dx": 4,
-              "fontSize": 11,
-              "color": "#555"
-            },
-            "encoding": {
-              "text": {
-                "field": "classes",
-                "type": "quantitative"
-              }
-            }
           }
         ],
         "encoding": {
           "y": {
             "field": "Function",
             "type": "nominal",
-            "sort": {
-              "field": "rank",
-              "order": "ascending"
-            },
+            "sort": "-x",
             "axis": {
               "title": null
             }
@@ -165,6 +125,10 @@
               "title": "Detailed classes"
             }
           ]
+        },
+        "mark": {
+          "type": "bar",
+          "color": "#111827"
         }
       }
     }
