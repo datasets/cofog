@@ -122,7 +122,10 @@
           "y": {
             "field": "Function",
             "type": "nominal",
-            "sort": "-x",
+            "sort": {
+              "field": "classes",
+              "order": "descending"
+            },
             "axis": {
               "title": null
             }
@@ -132,7 +135,8 @@
             "type": "quantitative",
             "axis": {
               "title": "Detailed classes",
-              "format": "d"
+              "format": "d",
+              "tickCount": 5
             }
           },
           "tooltip": [
