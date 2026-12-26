@@ -8,6 +8,16 @@ import os
 DOCX_URL = "https://www.ksh.hu/docs/osztalyozasok/cofog/cofog_tartalom_eng.docx"
 LOCAL_DOCX = "cofog_tartalom_eng.docx"
 
+# The document numbers its first headings automatically, so their codes are not
+# in the paragraph text. Without this, the notes of these three classes are lost.
+UNNUMBERED_HEADINGS = {
+    "Executive and legislative organs (CS)": "01.1.1",
+    "Financial and fiscal affairs (CS)": "01.1.2",
+    "External affairs (CS)": "01.1.3",
+}
+# Footnote that falls in the middle of the note for 01.1.3
+FOOTNOTE = "Note: CS and IS denote"
+
 def download_docx(url, save_path):
     if not os.path.exists(save_path):
         print("Downloading COFOG document...")
@@ -29,6 +39,11 @@ def extract_cofog_extended_notes(doc_path):
     extended_note = []
     
     for line in text:
+        plain = " ".join(line.split())
+        if plain.startswith(FOOTNOTE):
+            continue
+        if plain in UNNUMBERED_HEADINGS:
+            line = f"{UNNUMBERED_HEADINGS[plain]} {line}"
         match = re.match(r"(\d{1,2}(\.\d{1,2})*)\s+(.*)", line)  # Match COFOG codes
         if match:
             if current_code:  # Save previous entry

@@ -1,6 +1,8 @@
 <a className="gh-badge" href="https://datahub.io/core/cofog"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-The UN sorts government spending into 10 functions, from defence to social protection, split into 69 groups and 109 detailed classes; economic affairs has the most classes, 32. The full COFOG classification in English, French and Spanish, with explanatory notes.
+The UN sorts government spending into 10 functions, from defence to social protection, split into 69 groups and 109 detailed classes; economic affairs has the most classes, 32. The full COFOG classification in English, French and Spanish, with explanatory notes in English.
+
+This is the 1999 edition, still the current one in December 2026. The UN is revising it and plans to submit the new version for approval in 2028.
 
 COFOG is defined by the United Nations Statistics Division to classify the purpose of government outlays, such as consumption, investment and transfers.
 
@@ -29,10 +31,9 @@ The final merged dataset will be available at `data/cofog.csv`.
 
 ## Data
 
-Data was sourced from the [UN site][un-cofog] ([raw access database from the UN][accessdb]) and extracted using the scripts found in the scripts directory of the source data package. In addition to the UN site, versions of COFOG can also be [found on Eurostat](http://ec.europa.eu/eurostat/ramon/nomenclatures/index.cfm?TargetUrl=LST_CLS_DLD&StrNom=CL_COFOG99&StrLanguageCode=EN&StrLayoutCode=HIERARCHIC) with one advantage of the Eurostat data being the availability of additional languages (e.g. German).
+The codes and names come from the UN Statistics Division's files in [English](https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COFOG_english_structure.txt), [French](https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/cofog_French_structure.zip) and [Spanish](https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/cofog_spanish_structure.zip). The explanatory notes come from the [English COFOG document](https://www.ksh.hu/docs/osztalyozasok/cofog/cofog_tartalom_eng.docx) on the site of the Hungarian Central Statistical Office. They are extracted with the scripts in the `scripts` directory.
 
-[un-cofog]: http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=4&Lg=1
-[accessdb]: http://unstats.un.org/unsd/cr/registry/regdntransfer.asp?f=186
+Every one of the 109 classes has a note. Most functions and groups have none, because the document gives only their heading.
 
 ## License
 

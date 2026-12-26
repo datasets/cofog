@@ -1,13 +1,18 @@
 {
   "name": "cofog",
   "title": "Classification of the Functions of Government (COFOG)",
-  "homepage": "http://unstats.un.org/unsd/class/family/family2.asp?Cl=4",
+  "homepage": "https://unstats.un.org/unsd/classifications/Econ",
   "version": "1999",
   "sources": [
     {
       "name": "United Nations",
-      "path": "http://unstats.un.org/unsd/class/family/family2.asp?Cl=4",
-      "title": "United Nations"
+      "path": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COFOG_english_structure.txt",
+      "title": "UN Statistics Division: COFOG structure (1999)"
+    },
+    {
+      "name": "Hungarian Central Statistical Office",
+      "path": "https://www.ksh.hu/docs/osztalyozasok/cofog/cofog_tartalom_eng.docx",
+      "title": "English COFOG document with explanatory notes"
     }
   ],
   "licenses": [
@@ -17,7 +22,7 @@
       "title": "Open Data Commons Public Domain Dedication and License v1.0"
     }
   ],
-  "description": "The UN sorts government spending into 10 functions, from defence to social protection, split into 69 groups and 109 detailed classes; economic affairs has the most classes, 32. The full COFOG classification in English, French and Spanish, with explanatory notes.",
+  "description": "The UN sorts government spending into 10 functions, from defence to social protection, split into 69 groups and 109 detailed classes; economic affairs has the most classes, 32. The full COFOG classification (1999 edition) in English, French and Spanish, with explanatory notes in English.",
   "keywords": [
     "Reference",
     "Classification",
