@@ -85,7 +85,7 @@
             "filter": "length(split(datum.Code + '', '.')) == 3"
           },
           {
-            "calculate": "{'01':'General public services','02':'Defence','03':'Public order and safety','04':'Economic affairs','05':'Environmental protection','06':'Housing and community amenities','07':'Health','08':'Recreation, culture and religion','09':'Education','10':'Social protection'}[substring(datum.Code, 0, 2)]",
+            "calculate": "{'01':'General services','02':'Defence','03':'Order and safety','04':'Economic affairs','05':'Environment','06':'Housing','07':'Health','08':'Culture, religion','09':'Education','10':'Social protection'}[substring(datum.Code, 0, 2)]",
             "as": "Function"
           },
           {
