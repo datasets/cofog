@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/cofog"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-The UN sorts government spending into 10 functions, from defence to social protection, split into 69 groups and 109 detailed classes; economic affairs has the most classes, 32. The full COFOG classification in English, French and Spanish, with explanatory notes in English.
+The UN puts golf courses, zoos and the pay of clergy in the same box of government spending. It has 10 boxes in all, from defence to social protection, split into 69 groups and 109 classes. The full COFOG classification in English, French and Spanish, with explanatory notes in English.
 
 This is the 1999 edition, still the current one in December 2026. The UN is revising it and plans to submit the new version for approval in 2028.
 
