@@ -1,6 +1,6 @@
 {
   "name": "cofog",
-  "title": "Classification of the Functions of Government (COFOG)",
+  "title": "COFOG: Classification of the Functions of Government",
   "homepage": "https://unstats.un.org/unsd/classifications/Econ",
   "version": "1999",
   "sources": [
@@ -22,7 +22,7 @@
       "title": "Open Data Commons Public Domain Dedication and License v1.0"
     }
   ],
-  "description": "The UN puts golf courses, zoos and the pay of clergy in the same box of government spending. It has 10 boxes in all, from defence to social protection, split into 69 groups and 109 classes. The full COFOG classification (1999 edition) in English, French and Spanish, with explanatory notes in English.",
+  "description": "COFOG stands for Classification of the Functions of Government, the UN's way of sorting public spending by purpose. It has 10 divisions, from defence to social protection, split into 69 groups and 109 classes. In English, French and Spanish. Golf courses and the clergy share a division.",
   "keywords": [
     "Reference",
     "Classification",

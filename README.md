@@ -1,12 +1,27 @@
 <a className="gh-badge" href="https://datahub.io/core/cofog"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-The UN puts golf courses, zoos and the pay of clergy in the same box of government spending. It has 10 boxes in all, from defence to social protection, split into 69 groups and 109 classes. The full COFOG classification in English, French and Spanish, with explanatory notes in English.
+COFOG stands for Classification of the Functions of Government. It is the UN's standard way to sort public spending by what it is for, in 10 divisions split into 69 groups and 109 classes. This is the full classification in English, French and Spanish, with explanatory notes in English. Golf courses, zoos and the pay of clergy all sit in the same division.
 
 This is the 1999 edition, still the current one in December 2026. The UN is revising it and plans to submit the new version for approval in 2028.
 
 COFOG is defined by the United Nations Statistics Division to classify the purpose of government outlays, such as consumption, investment and transfers.
 
 These functions are designed to be general enough to apply to the government of different countries. The accounts of each country in the United Nations are presented under these categories. The value of this is that the accounts of different countries can be compared.
+
+## The ten COFOG divisions
+
+| Code | Division |
+|---|---|
+| 01 | General public services |
+| 02 | Defence |
+| 03 | Public order and safety |
+| 04 | Economic affairs |
+| 05 | Environmental protection |
+| 06 | Housing and community amenities |
+| 07 | Health |
+| 08 | Recreation, culture and religion |
+| 09 | Education |
+| 10 | Social protection |
 
 ## Preparation
 
